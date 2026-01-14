@@ -1,0 +1,37 @@
+.lang-dropdown {
+  position: relative;
+}
+
+.lang-current {
+  width: 35px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.lang-options {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: white;
+  padding: 8px 12px;
+  width: 150px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  z-index: 100;
+}
+
+.lang-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px;
+  cursor: pointer;
+}
+
+.lang-option img {
+  width: 25px;
+}
+
+.lang-option:hover {
+  background: #f0f0f0;
+}
